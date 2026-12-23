@@ -172,14 +172,14 @@ const UI_DICT = {
         theory: "Nazariya",
         theorySubtitle: "Amaliy qöllanilişi va tahlili",
         theoryTab: "Nazariya",
-        conceptTitle: "🎯 Mohiyati va Ta'rifi",
-        appTitle: "💡 Qayerda va nima uçun kerak?",
-        complexityTitle: "⏱️ Murakkablik Tahlili",
+        conceptTitle: "Mohiyati va Ta'rifi",
+        appTitle: "Qayerda va nima uçun kerak?",
+        complexityTitle: "Murakkablik Tahlili",
         bestCase: "Eng yaxşi",
         avgCase: "Örtaça",
         worstCase: "Eng yomon",
         spaceComp: "Qöşimça xotira",
-        stepsTitle: "⚙️ Işlaş Qadamlari",
+        stepsTitle: "Işlaş Qadamlari",
         prosTitle: "✅ Afzalliklari",
         consTitle: "⚠️ Kamçiliklari",
         hideTheory: "Panelni yaşiriş",
@@ -275,25 +275,25 @@ function renderTheoryPanel() {
         let dBtns = '';
         if (mat.pptx) {
             const pLabel = mat.pptxLabel || mat.pptxName || (L.downloadPptx || 'Taqdimot (.pptx)');
-            dBtns += `<a href="${mat.pptx}" download="${mat.pptxName || ''}" class="mat-download-btn pptx" title="${pLabel}">📥 ${pLabel}</a>`;
+            dBtns += `<a href="${mat.pptx}" download="${mat.pptxName || ''}" class="mat-download-btn pptx" title="${pLabel}">${Ikon('file', 15)} ${pLabel}</a>`;
         }
         if (mat.extraPptx && mat.extraPptx.length) {
             mat.extraPptx.forEach(p => {
-                dBtns += `<a href="${p.file}" download class="mat-download-btn pptx" title="${p.name}">📥 ${p.name}</a>`;
+                dBtns += `<a href="${p.file}" download class="mat-download-btn pptx" title="${p.name}">${Ikon('file', 15)} ${p.name}</a>`;
             });
         }
         if (mat.zip) {
             const zLabel = mat.zipLabel || (L.downloadZip || 'Barça kodlar (.zip)');
-            dBtns += `<a href="${mat.zip}" download="${mat.zipName || ''}" class="mat-download-btn zip" title="${zLabel}">📦 ${zLabel}</a>`;
+            dBtns += `<a href="${mat.zip}" download="${mat.zipName || ''}" class="mat-download-btn zip" title="${zLabel}">${Ikon('box', 15)} ${zLabel}</a>`;
         }
         if (mat.extraZip && mat.extraZip.length) {
             mat.extraZip.forEach(z => {
-                dBtns += `<a href="${z.file}" download class="mat-download-btn zip" title="${z.name}">📦 ${z.name}</a>`;
+                dBtns += `<a href="${z.file}" download class="mat-download-btn zip" title="${z.name}">${Ikon('box', 15)} ${z.name}</a>`;
             });
         }
         theoryDownloadHtml = `
             <div class="theory-download-box">
-                <div class="theory-download-title">📥 ${L.lectureBadge || "Ma'ruza materiallari"}: ${mat.lectureNum}</div>
+                <div class="theory-download-title">${Ikon('file', 15)} ${L.lectureBadge || "Ma'ruza materiallari"}: ${mat.lectureNum}</div>
                 <div style="display:flex; flex-wrap:wrap; gap:6px;">
                     ${dBtns}
                 </div>
@@ -369,25 +369,25 @@ function renderTheoryPanel() {
         let dBtns = '';
         if (mat.pptx) {
             const pLabel = mat.pptxLabel || mat.pptxName || (L.downloadPptx || 'Taqdimot (.pptx)');
-            dBtns += `<a href="${mat.pptx}" download="${mat.pptxName || ''}" class="mat-download-btn pptx" title="${pLabel}">📥 ${pLabel}</a>`;
+            dBtns += `<a href="${mat.pptx}" download="${mat.pptxName || ''}" class="mat-download-btn pptx" title="${pLabel}">${Ikon('file', 15)} ${pLabel}</a>`;
         }
         if (mat.extraPptx && mat.extraPptx.length) {
             mat.extraPptx.forEach(p => {
-                dBtns += `<a href="${p.file}" download class="mat-download-btn pptx" title="${p.name}">📥 ${p.name}</a>`;
+                dBtns += `<a href="${p.file}" download class="mat-download-btn pptx" title="${p.name}">${Ikon('file', 15)} ${p.name}</a>`;
             });
         }
         if (mat.zip) {
             const zLabel = mat.zipLabel || (L.downloadZip || 'Barça kodlar (.zip)');
-            dBtns += `<a href="${mat.zip}" download="${mat.zipName || ''}" class="mat-download-btn zip" title="${zLabel}">📦 ${zLabel}</a>`;
+            dBtns += `<a href="${mat.zip}" download="${mat.zipName || ''}" class="mat-download-btn zip" title="${zLabel}">${Ikon('box', 15)} ${zLabel}</a>`;
         }
         if (mat.extraZip && mat.extraZip.length) {
             mat.extraZip.forEach(z => {
-                dBtns += `<a href="${z.file}" download class="mat-download-btn zip" title="${z.name}">📦 ${z.name}</a>`;
+                dBtns += `<a href="${z.file}" download class="mat-download-btn zip" title="${z.name}">${Ikon('box', 15)} ${z.name}</a>`;
             });
         }
         theoryDownloadHtml = `
             <div class="theory-download-box">
-                <div class="theory-download-title">📥 ${L.lectureBadge || "Ma'ruza materiallari"}: ${mat.lectureNum}</div>
+                <div class="theory-download-title">${Ikon('file', 15)} ${L.lectureBadge || "Ma'ruza materiallari"}: ${mat.lectureNum}</div>
                 <div style="display:flex; flex-wrap:wrap; gap:6px;">
                     ${dBtns}
                 </div>
@@ -431,7 +431,7 @@ function renderTheoryPanel() {
                     <span class="complexity-val">${comp.space || "—"}</span>
                 </div>
             </div>
-            ${compNotes ? `<div class="complexity-notes">ℹ️ ${compNotes}</div>` : ''}
+            ${compNotes ? `<div class="complexity-notes">${compNotes}</div>` : ''}
         </div>
 
         ${stepsHtml}
@@ -480,12 +480,12 @@ function initTheme() {
     const lightCss = document.getElementById('hljsLight');
     if (darkMode) {
         document.body.setAttribute('data-theme', 'dark');
-        themeToggle.innerText = '☀️';
+        themeToggle.innerHTML = Ikon('sun', 19);
         if (darkCss) darkCss.disabled = false;
         if (lightCss) lightCss.disabled = true;
     } else {
         document.body.removeAttribute('data-theme');
-        themeToggle.innerText = '🌙';
+        themeToggle.innerHTML = Ikon('moon', 19);
         // Kod oynalari doim töq (uç darslik uslubi)
         if (darkCss) darkCss.disabled = false;
         if (lightCss) lightCss.disabled = true;
@@ -511,6 +511,7 @@ function setStatus(text) {
 }
 
 // ==================== 1-LEVEL NAVBAR ====================
+const TOPIC_ICONS = { lists: 'linked', stack: 'stack', queue: 'queue', sorting: 'bars', recursion: 'recursion', binary_tree: 'bintree', searching: 'search', non_binary_tree: 'ntree', hashing: 'hash', graphs: 'graph' };
 function renderPrimaryNavbar() {
     primaryNavbar.innerHTML = '';
     DSA_TOPICS.forEach(topic => {
@@ -518,7 +519,7 @@ function renderPrimaryNavbar() {
         btn.className = `nav-tab-1 ${topic.id === currentCategory ? 'active' : ''}`;
         btn.setAttribute('role', 'tab');
         btn.setAttribute('aria-selected', topic.id === currentCategory ? 'true' : 'false');
-        btn.innerHTML = `<span>${topic.title[currentLang] || topic.title['uz']}</span>`;
+        btn.innerHTML = `${Ikon(TOPIC_ICONS[topic.id], 18)}<span>${topic.title[currentLang] || topic.title['uz']}</span>`;
         btn.addEventListener('click', () => {
             if (isSorting) stopSorting();
             selectCategory(topic.id);
@@ -599,6 +600,7 @@ function updateTopicInfo() {
     const { cat, sub } = getCurrentTopicAndSub();
     if (!sub) return;
     currentTopicTitle.textContent = `${sub.title[currentLang] || sub.title['uz']}`;
+    document.getElementById('topicIcon').innerHTML = Ikon.cube(TOPIC_ICONS[cat.id], 30);
     currentTopicDesc.textContent = sub.desc ? (sub.desc[currentLang] || sub.desc['uz']) : "";
     renderTopicMaterials();
 }
@@ -624,7 +626,7 @@ function renderTopicMaterials() {
         const msg = (mat.statusMessage && (mat.statusMessage[currentLang] || mat.statusMessage['uz'])) || "Hozirça mavjud emas (Tez kunda taqdim etiladi)";
         bar.innerHTML = `
             <div class="lecture-downloads-widget widget-pending">
-                <span class="lecture-mat-badge">📚 ${titleStr}</span>
+                <span class="lecture-mat-badge">${Ikon('book', 15)} ${titleStr}</span>
                 <span class="mat-pending-tag">🔒 ${msg}</span>
             </div>
         `;
@@ -636,7 +638,7 @@ function renderTopicMaterials() {
         const pLabel = mat.pptxLabel || mat.pptxName || (L.downloadPptx || 'Taqdimot (.pptx)');
         pptxBtns += `
             <a href="${mat.pptx}" download="${mat.pptxName || ''}" class="mat-download-btn pptx" title="${pLabel}">
-                📥 <span>${pLabel}</span>
+                ${Ikon('file', 15)} <span>${pLabel}</span>
             </a>
         `;
     }
@@ -644,7 +646,7 @@ function renderTopicMaterials() {
         mat.extraPptx.forEach(p => {
             pptxBtns += `
                 <a href="${p.file}" download class="mat-download-btn pptx" title="${p.name}">
-                    📥 <span>${p.name}</span>
+                    ${Ikon('file', 15)} <span>${p.name}</span>
                 </a>
             `;
         });
@@ -655,7 +657,7 @@ function renderTopicMaterials() {
         const zLabel = mat.zipLabel || (L.downloadZip || 'Barça kodlar (.zip)');
         zipBtns += `
             <a href="${mat.zip}" download="${mat.zipName || ''}" class="mat-download-btn zip" title="${zLabel}">
-                📦 <span>${zLabel}</span>
+                ${Ikon('box', 15)} <span>${zLabel}</span>
             </a>
         `;
     }
@@ -663,7 +665,7 @@ function renderTopicMaterials() {
         mat.extraZip.forEach(z => {
             zipBtns += `
                 <a href="${z.file}" download class="mat-download-btn zip" title="${z.name}">
-                    📦 <span>${z.name}</span>
+                    ${Ikon('box', 15)} <span>${z.name}</span>
                 </a>
             `;
         });
@@ -674,7 +676,7 @@ function renderTopicMaterials() {
     if (mat.codes && mat.codes.length > 0) {
         toggleBtnHtml = `
             <button type="button" class="mat-download-btn files-toggle" id="topicCppToggleBtn" onclick="toggleTopicCppList()" title="Alohida .cpp fayllarni köriş">
-                📄 <span>${L.showCppFiles || 'C++ fayllar'} (${mat.codes.length})</span> ▾
+                ${Ikon('file', 15)} <span>${L.showCppFiles || 'C++ fayllar'} (${mat.codes.length})</span> ▾
             </button>
         `;
 
@@ -684,7 +686,7 @@ function renderTopicMaterials() {
                     const isRelated = c.subtopics && c.subtopics.includes(currentSubId);
                     return `
                         <a href="${c.file}" download class="cpp-file-chip ${isRelated ? 'active-highlight' : ''}" title="${c.name}">
-                            💾 <span>${c.name}</span>
+                            ${Ikon('code', 15)} <span>${c.name}</span>
                         </a>
                     `;
                 }).join('')}
@@ -694,7 +696,7 @@ function renderTopicMaterials() {
 
     bar.innerHTML = `
         <div class="lecture-downloads-widget">
-            <span class="lecture-mat-badge">📚 ${titleStr}</span>
+            <span class="lecture-mat-badge">${Ikon('book', 15)} ${titleStr}</span>
             <div class="lecture-download-btns">
                 ${pptxBtns}
                 ${zipBtns}
@@ -712,10 +714,10 @@ function toggleTopicCppList() {
     const L = UI_DICT[currentLang] || UI_DICT['uz'];
     if (dd.style.display === 'none' || !dd.style.display) {
         dd.style.display = 'flex';
-        if (btn) btn.innerHTML = `📄 <span>${L.showCppFiles || 'C++ fayllar'}</span> ▴`;
+        if (btn) btn.innerHTML = `${Ikon('file', 15)} <span>${L.showCppFiles || 'C++ fayllar'}</span> ▴`;
     } else {
         dd.style.display = 'none';
-        if (btn) btn.innerHTML = `📄 <span>${L.showCppFiles || 'C++ fayllar'}</span> ▾`;
+        if (btn) btn.innerHTML = `${Ikon('file', 15)} <span>${L.showCppFiles || 'C++ fayllar'}</span> ▾`;
     }
 }
 
@@ -763,24 +765,24 @@ function renderMaterialsModalContent() {
             const descStr = (doc.desc && (doc.desc[currentLang] || doc.desc['uz'])) || '';
             let acts = '';
             if (doc.link) {
-                acts += `<a href="${doc.link}" target="_blank" rel="noopener noreferrer" class="mat-download-btn pdf" style="background:#059669; border-color:#059669; color:#fff;" title="Google Sheets online jadvalni oçiş">📈 <span>Online Oçiş ↗</span></a>`;
+                acts += `<a href="${doc.link}" target="_blank" rel="noopener noreferrer" class="mat-download-btn pdf" style="background:#059669; border-color:#059669; color:#fff;" title="Google Sheets online jadvalni oçiş">${Ikon('chart', 15)} <span>Online Oçiş ↗</span></a>`;
             }
             if (doc.pdf) {
-                acts += `<a href="${doc.pdf}" download class="mat-download-btn pdf" title="PDF formatida yuklab oliş">📥 <span>PDF formatida yuklab oliş</span></a>`;
+                acts += `<a href="${doc.pdf}" download class="mat-download-btn pdf" title="PDF formatida yuklab oliş">${Ikon('file', 15)} <span>PDF formatida yuklab oliş</span></a>`;
             }
             if (doc.docx) {
-                acts += `<a href="${doc.docx}" download class="mat-download-btn docx" title="Word (.docx) formatida yuklab oliş">📄 <span>Word (.docx)</span></a>`;
+                acts += `<a href="${doc.docx}" download class="mat-download-btn docx" title="Word (.docx) formatida yuklab oliş">${Ikon('file', 15)} <span>Word (.docx)</span></a>`;
             }
             if (doc.xlsx) {
-                acts += `<a href="${doc.xlsx}" download class="mat-download-btn docx" title="Excel (.xlsx) jadvalini yuklaş">📊 <span>Excel (.xlsx)</span></a>`;
+                acts += `<a href="${doc.xlsx}" download class="mat-download-btn docx" title="Excel (.xlsx) jadvalini yuklaş">${Ikon('chart', 15)} <span>Excel (.xlsx)</span></a>`;
             }
             if (doc.image) {
-                acts += `<a href="${doc.image}" target="_blank" class="mat-download-btn docx" style="border-color:#3b82f6; color:#2563eb;" title="Yoriqnoma infografikasini oçiş">🗺️ <span>Rasmni köriş ↗</span></a>`;
+                acts += `<a href="${doc.image}" target="_blank" class="mat-download-btn docx" style="border-color:#3b82f6; color:#2563eb;" title="Yoriqnoma infografikasini oçiş">${Ikon('path', 15)} <span>Rasmni köriş ↗</span></a>`;
             }
             return `
                 <div class="materials-featured-doc">
                     <div class="featured-doc-left">
-                        <span class="featured-doc-icon">📘</span>
+                        <span class="featured-doc-icon">${Ikon('book', 22)}</span>
                         <div class="featured-doc-info">
                             <h4 class="featured-doc-title">${titleStr}</h4>
                             <p class="featured-doc-desc">${descStr}</p>
@@ -811,7 +813,7 @@ function renderMaterialsModalContent() {
                 <div class="mat-card-item mat-pending">
                     <div class="mat-card-header">
                         <div class="mat-card-title">
-                            <span>📖</span>
+                            <span>${Ikon('book', 18)}</span>
                             <span>${titleStr}</span>
                         </div>
                         <div class="mat-card-actions">
@@ -825,22 +827,22 @@ function renderMaterialsModalContent() {
         let pBtns = '';
         if (item.pptx) {
             const pLabel = item.pptxLabel || item.pptxName || (L.downloadPptx || 'Taqdimot (.pptx)');
-            pBtns += `<a href="${item.pptx}" download="${item.pptxName || ''}" class="mat-download-btn pptx" title="${pLabel}">📥 ${pLabel}</a>`;
+            pBtns += `<a href="${item.pptx}" download="${item.pptxName || ''}" class="mat-download-btn pptx" title="${pLabel}">${Ikon('file', 15)} ${pLabel}</a>`;
         }
         if (item.extraPptx && item.extraPptx.length) {
             item.extraPptx.forEach(p => {
-                pBtns += `<a href="${p.file}" download class="mat-download-btn pptx" title="${p.name}">📥 ${p.name}</a>`;
+                pBtns += `<a href="${p.file}" download class="mat-download-btn pptx" title="${p.name}">${Ikon('file', 15)} ${p.name}</a>`;
             });
         }
 
         let zBtns = '';
         if (item.zip) {
             const zLabel = item.zipLabel || (L.downloadZip || 'Barça kodlar (.zip)');
-            zBtns += `<a href="${item.zip}" download="${item.zipName || ''}" class="mat-download-btn zip" title="${zLabel}">📦 ${zLabel}</a>`;
+            zBtns += `<a href="${item.zip}" download="${item.zipName || ''}" class="mat-download-btn zip" title="${zLabel}">${Ikon('box', 15)} ${zLabel}</a>`;
         }
         if (item.extraZip && item.extraZip.length) {
             item.extraZip.forEach(z => {
-                zBtns += `<a href="${z.file}" download class="mat-download-btn zip" title="${z.name}">📦 ${z.name}</a>`;
+                zBtns += `<a href="${z.file}" download class="mat-download-btn zip" title="${z.name}">${Ikon('box', 15)} ${z.name}</a>`;
             });
         }
 
@@ -850,7 +852,7 @@ function renderMaterialsModalContent() {
                 <div class="mat-card-files">
                     ${item.codes.map(c => `
                         <a href="${c.file}" download class="cpp-file-chip" title="${c.name}">
-                            💾 <span>${c.name}</span>
+                            ${Ikon('code', 15)} <span>${c.name}</span>
                         </a>
                     `).join('')}
                 </div>
@@ -861,7 +863,7 @@ function renderMaterialsModalContent() {
             <div class="mat-card-item">
                 <div class="mat-card-header">
                     <div class="mat-card-title">
-                        <span>📖</span>
+                        <span>${Ikon('book', 18)}</span>
                         <span>${titleStr}</span>
                     </div>
                     <div class="mat-card-actions">
@@ -1028,8 +1030,7 @@ function renderControls() {
             const items = document.querySelectorAll('.stack-item');
             if (items.length) {
                 const topEl = items[0];
-                topEl.style.boxShadow = '0 0 16px #f59e0b';
-                setTimeout(() => topEl.style.boxShadow = '', 1000);
+                topEl.animate([{ transform: 'none' }, { transform: 'translateY(-14px)' }, { transform: 'none' }], { duration: 700, easing: 'ease-in-out' });
             }
         };
         document.getElementById('btnClear').onclick = () => {
@@ -1144,10 +1145,10 @@ function renderControls() {
             viewToggleHtml = `
                 <div class="control-group view-switcher">
                     <button class="btn-secondary ${sortViewMode === 'tree' ? 'active' : ''}" id="btnViewTree">
-                        🌿 ${L.treeView}
+                        ${L.treeView}
                     </button>
                     <button class="btn-secondary ${sortViewMode === 'bar' ? 'active' : ''}" id="btnViewBar">
-                        📊 ${L.barView}
+                        ${Ikon('chart', 15)} ${L.barView}
                     </button>
                 </div>
             `;
@@ -1155,10 +1156,10 @@ function renderControls() {
             viewToggleHtml = `
                 <div class="control-group view-switcher">
                     <button class="btn-secondary ${sortViewMode === 'group' ? 'active' : ''}" id="btnViewGroup">
-                        📑 ${L.groupView}
+                        ${L.groupView}
                     </button>
                     <button class="btn-secondary ${sortViewMode === 'bar' ? 'active' : ''}" id="btnViewBar">
-                        📊 ${L.barView}
+                        ${Ikon('chart', 15)} ${L.barView}
                     </button>
                 </div>
             `;
@@ -1166,10 +1167,10 @@ function renderControls() {
             viewToggleHtml = `
                 <div class="control-group view-switcher">
                     <button class="btn-secondary ${sortViewMode === 'board' ? 'active' : ''}" id="btnViewBoard">
-                        📋 ${L.boardView || "Jadvalli tuşuntiriş"}
+                        ${L.boardView || "Jadvalli tuşuntiriş"}
                     </button>
                     <button class="btn-secondary ${sortViewMode === 'bar' ? 'active' : ''}" id="btnViewBar">
-                        📊 ${L.barView}
+                        ${Ikon('chart', 15)} ${L.barView}
                     </button>
                 </div>
             `;
@@ -1283,11 +1284,31 @@ function renderControls() {
             <button class="btn-secondary" id="btnInorder">${L.inorder}</button>
             <button class="btn-secondary" id="btnClearTree">${L.clear}</button>
         `;
-        document.getElementById('btnInsertTree').onclick = () => {
+        const btnInsertTree = document.getElementById('btnInsertTree');
+        btnInsertTree.onclick = async () => {
             const val = parseSafeInt(document.getElementById('ctrlVal')?.value, () => Math.floor(Math.random() * 90) + 10);
+            // Joyini topiş: har bir tugunda çapga yoki öngga
+            btnInsertTree.disabled = true;
+            let curr = treeRoot;
+            while (curr) {
+                const el = document.getElementById('treenode-' + curr.val);
+                if (!btnInsertTree.isConnected || !el) return;
+                if (curr.val === val) {
+                    setStatus(`${val} daraxtda bor. BST da takror saqlanmaydi`);
+                    btnInsertTree.disabled = false;
+                    return;
+                }
+                el.classList.add('highlight');
+                setStatus(`${val} ${val < curr.val ? '<' : '>'} ${curr.val}: ${val < curr.val ? 'çapga' : 'öngga'} yuramiz`);
+                await sleep(650);
+                el.classList.remove('highlight');
+                curr = val < curr.val ? curr.left : curr.right;
+            }
+            if (!btnInsertTree.isConnected) return;
+            btnInsertTree.disabled = false;
             treeRoot = insertBST(treeRoot, val);
             renderTree();
-            setStatus(`Daraxtga ${val} qöşildi`);
+            setStatus(`Böş joy topildi: ${val} şu yerga qöyildi`);
         };
         document.getElementById('btnSearchTree').onclick = async () => {
             const val = parseSafeInt(document.getElementById('ctrlVal')?.value, 45);
@@ -1337,11 +1358,9 @@ function renderControls() {
             if (btnSearch) btnSearch.disabled = true;
 
             try {
-                if (sub.id === "binary" || sub.id === "binary_rec" || sub.id === "interpolation") {
-                    await runBinarySearch(target, signal);
-                } else {
-                    await runLinearSearch(target, signal);
-                }
+                if (sub.id === "interpolation") await runInterpolationSearch(target, signal);
+                else if (sub.id === "binary" || sub.id === "binary_rec") await runBinarySearch(target, signal, sub.id === "binary_rec");
+                else await runLinearSearch(target, signal, sub.id === "linear_ordered");
             } catch (e) {
                 console.log("Search aborted");
             } finally {
@@ -1361,7 +1380,7 @@ function renderControls() {
         document.getElementById('btnClearSearch').onclick = () => {
             if (searchAbortCtrl) searchAbortCtrl.abort();
             isSearching = false;
-            document.querySelectorAll('.cell-box').forEach(c => c.className = 'cell-box');
+            markCells(0, searchArray.length);
             setStatus("Qidiruv belgilari tozalandi");
         };
     }
@@ -1576,7 +1595,7 @@ function renderControls() {
     const theoryToggleBtn = document.createElement('button');
     theoryToggleBtn.type = 'button';
     theoryToggleBtn.className = 'btn-secondary theory-ctrl-toggle';
-    theoryToggleBtn.innerHTML = `📖 <span>${L.theoryTab || 'Nazariya'}</span>`;
+    theoryToggleBtn.innerHTML = `<span>${L.theoryTab || 'Nazariya'}</span>`;
     theoryToggleBtn.title = L.theorySubtitle || "Nazariya panelini körsatiş/yaşiriş";
     theoryToggleBtn.onclick = () => {
         const layout = document.getElementById('workspaceLayout');
@@ -1913,6 +1932,7 @@ function renderSearchGrid() {
         cell.innerHTML = `
             <span class="cell-index">[${idx}]</span>
             <div class="cell-box" id="scell-${idx}">${val}</div>
+            <span class="cell-ptr"></span>
         `;
         container.appendChild(cell);
     });
@@ -1920,70 +1940,89 @@ function renderSearchGrid() {
     visualization.appendChild(container);
 }
 
-async function runLinearSearch(target, signal) {
-    // Reset any previous highlights immediately
-    document.querySelectorAll('.cell-box').forEach(c => c.className = 'cell-box');
-    setStatus(`Çiziqli qidiruv: ${target} elementi qidirilmoqda...`);
-
-    for (let i = 0; i < searchArray.length; i++) {
-        if (signal && signal.aborted) return;
-        const el = document.getElementById('scell-' + i);
-        if (el) el.classList.add('active');
-
-        try {
-            await sleep(400, signal);
-        } catch (err) {
-            if (el) el.classList.remove('active');
-            throw err;
-        }
-
-        if (searchArray[i] === target) {
-            if (el) {
-                el.classList.remove('active');
-                el.classList.add('found');
-            }
-            setStatus(UI_DICT[currentLang].foundAt.replace('{val}', target).replace('{idx}', i));
-            return;
-        }
-        if (el) el.classList.remove('active');
-    }
-    setStatus(UI_DICT[currentLang].notFound.replace('{val}', target));
+// Kataklarni belgilaş: tirik oraliq [l, r] taşqarisi xira, körsatkiçlar katak ostida
+function markCells(l, r, ptr = {}, active = -1) {
+    searchArray.forEach((_, i) => {
+        const cell = document.getElementById('scell-' + i);
+        if (!cell) return;
+        cell.className = 'cell-box' + (i === active ? ' active' : '');
+        cell.parentElement.classList.toggle('out', i < l || i > r);
+        cell.parentElement.querySelector('.cell-ptr').textContent = Object.keys(ptr).filter(k => ptr[k] === i).join(' ');
+    });
+}
+function cellFound(i) {
+    const cell = document.getElementById('scell-' + i);
+    if (cell) cell.className = 'cell-box found';
 }
 
-async function runBinarySearch(target, signal) {
-    // Reset any previous highlights immediately
-    document.querySelectorAll('.cell-box').forEach(c => c.className = 'cell-box');
-    setStatus(`Binar qidiruv: ${target} elementi qidirilmoqda...`);
-    let left = 0, right = searchArray.length - 1;
-
-    while (left <= right) {
-        if (signal && signal.aborted) return;
-        let mid = Math.floor((left + right) / 2);
-        const midEl = document.getElementById('scell-' + mid);
-        if (midEl) midEl.classList.add('active');
-        setStatus(`L=[${left}], MID=[${mid}], R=[${right}] : soliştirilmoqda ${searchArray[mid]}`);
-
-        try {
-            await sleep(600, signal);
-        } catch (err) {
-            if (midEl) midEl.classList.remove('active');
-            throw err;
-        }
-
-        if (searchArray[mid] === target) {
-            if (midEl) {
-                midEl.classList.remove('active');
-                midEl.classList.add('found');
-            }
-            setStatus(UI_DICT[currentLang].foundAt.replace('{val}', target).replace('{idx}', mid));
+async function runLinearSearch(target, signal, ordered = false) {
+    const n = searchArray.length;
+    for (let i = 0; i < n; i++) {
+        const v = searchArray[i];
+        markCells(i, n - 1, { i }, i);
+        const next = v === target ? 'topildi!' : ordered && v > target ? `${v} > ${target}, massiv tartiblangan: keyin ham yöq` : 'teng emas, keyingisiga ötamiz';
+        setStatus(`${i + 1}-tekşiruv: ${v} va ${target}. ${next}`);
+        await sleep(700, signal);
+        if (v === target) {
+            cellFound(i);
+            setStatus(`${UI_DICT[currentLang].foundAt.replace('{val}', target).replace('{idx}', i)} Tekşiruvlar: ${i + 1}`);
             return;
         }
-
-        if (midEl) midEl.classList.remove('active');
-        if (searchArray[mid] < target) left = mid + 1;
-        else right = mid - 1;
+        if (ordered && v > target) {
+            markCells(0, -1);
+            setStatus(`${target} yöq. Tartib tufayli ${i + 1} ta tekşiruvda töxtadik, ${n} ta emas`);
+            return;
+        }
     }
-    setStatus(UI_DICT[currentLang].notFound.replace('{val}', target));
+    markCells(0, -1);
+    setStatus(`${UI_DICT[currentLang].notFound.replace('{val}', target)} Tekşiruvlar: ${n}`);
+}
+
+async function runBinarySearch(target, signal, recursive = false) {
+    let left = 0, right = searchArray.length - 1, count = 0;
+    while (left <= right) {
+        const mid = Math.floor((left + right) / 2), v = searchArray[mid];
+        count++;
+        markCells(left, right, { L: left, M: mid, R: right }, mid);
+        setStatus(`${recursive ? `qidir(${left}, ${right}) çaqirildi. ` : ''}Örtasi: a[${mid}] = ${v}`);
+        await sleep(900, signal);
+        if (v === target) {
+            cellFound(mid);
+            setStatus(`${UI_DICT[currentLang].foundAt.replace('{val}', target).replace('{idx}', mid)} Tekşiruvlar: ${count}`);
+            return;
+        }
+        const goRight = v < target;
+        setStatus(`${v} ${goRight ? '<' : '>'} ${target}: ${goRight ? 'çap' : 'öng'} yarmi keraksiz`);
+        if (goRight) left = mid + 1; else right = mid - 1;
+        markCells(left, right, left <= right ? { L: left, R: right } : {});
+        await sleep(900, signal);
+    }
+    setStatus(`${UI_DICT[currentLang].notFound.replace('{val}', target)} Tekşiruvlar: ${count}`);
+}
+
+// Interpolyatsion qidiriş: örtasi emas, qiymatga qarab taxminiy örin hisoblanadi
+async function runInterpolationSearch(target, signal) {
+    let left = 0, right = searchArray.length - 1, count = 0;
+    while (left <= right && target >= searchArray[left] && target <= searchArray[right]) {
+        const lo = searchArray[left], hi = searchArray[right];
+        const pos = hi === lo ? left : left + Math.floor((target - lo) * (right - left) / (hi - lo));
+        const v = searchArray[pos];
+        count++;
+        markCells(left, right, { L: left, P: pos, R: right }, pos);
+        setStatus(hi === lo ? `Bitta qiymat qoldi: ${v}` : `P = ${left} + (${target} − ${lo}) · ${right - left} / (${hi} − ${lo}) = ${pos}`);
+        await sleep(1300, signal);
+        if (v === target) {
+            cellFound(pos);
+            setStatus(`${UI_DICT[currentLang].foundAt.replace('{val}', target).replace('{idx}', pos)} Tekşiruvlar: ${count}`);
+            return;
+        }
+        if (v < target) left = pos + 1; else right = pos - 1;
+        setStatus(`${v} ${v < target ? '<' : '>'} ${target}: ${v < target ? 'öng' : 'çap'} tomonda davom etamiz`);
+        markCells(left, right, left <= right ? { L: left, R: right } : {});
+        await sleep(900, signal);
+    }
+    markCells(0, -1);
+    setStatus(`${UI_DICT[currentLang].notFound.replace('{val}', target)} Tekşiruvlar: ${count}`);
 }
 // ==================== CIRCULAR & LINKED QUEUE VISUALIZERS ====================
 function initStaticCircularQueue() {
@@ -2746,7 +2785,7 @@ function renderOpenAddressing(highlightIdx = -1, highlightState = '') {
     const traceBox = document.createElement('div');
     traceBox.className = 'open-hash-trace-box';
     traceBox.innerHTML = `
-        <div class="trace-title">📋 <span>Zontlaş va Qadamlar Tarixi (Linear Probing Trace):</span></div>
+        <div class="trace-title"><span>Zontlaş va Qadamlar Tarixi (Linear Probing Trace):</span></div>
         ${openHashLogs.length === 0 ? '<div style="color:var(--text-muted); font-size:0.8rem;">Amallar tarixi böş</div>' : openHashLogs.map(l => `<div class="trace-step">${l}</div>`).join('')}
     `;
     container.appendChild(traceBox);
@@ -2849,7 +2888,7 @@ async function searchOpenAddressing(x) {
     isProbingRunning = true;
 
     const h = ((x % OPEN_HASH_SIZE) + OPEN_HASH_SIZE) % OPEN_HASH_SIZE;
-    openHashLogs.push(`🔍 <b>Qidiriş(${x})</b>: h(${x}) = ${x} mod ${OPEN_HASH_SIZE} = ${h}.`);
+    openHashLogs.push(`<b>Qidiriş(${x})</b>: h(${x}) = ${x} mod ${OPEN_HASH_SIZE} = ${h}.`);
     setStatus(`Qidiriş: h(${x}) = ${x} % 10 = ${h}-katakdan başlanmoqda...`);
     renderOpenAddressing(h, 'probe-active');
     await sleep(450);
@@ -2868,7 +2907,7 @@ async function searchOpenAddressing(x) {
             break;
         } else if (openHashTable[i].item === x) {
             found = true;
-            openHashLogs.push(`🎯 Topildi! ${x} qiymati [${i}]-katakda topildi (Zontlaş qadami: ${trials}).`);
+            openHashLogs.push(`Topildi! ${x} qiymati [${i}]-katakda topildi (Zontlaş qadami: ${trials}).`);
             setStatus(`Topildi: ${x} qiymati [${i}]-katakda topildi!`);
             renderOpenAddressing(i, 'probe-target');
             await sleep(750);
@@ -4300,7 +4339,7 @@ function renderTrie() {
     header.className = 'trie-header-info';
     header.innerHTML = `
         <span style="font-weight:700; color:var(--text-muted); font-size:0.9rem;">Saqlangan sözlar:</span>
-        ${trieWordsList.map(w => `<span class="trie-word-pill" id="tpill-${w}">📖 ${w}</span>`).join('')}
+        ${trieWordsList.map(w => `<span class="trie-word-pill" id="tpill-${w}">${w}</span>`).join('')}
     `;
     container.appendChild(header);
 
@@ -4394,7 +4433,7 @@ async function searchTrie(word) {
         });
         const pill = document.getElementById('tpill-' + cleanWord);
         if (pill) pill.classList.add('active');
-        setStatus(`Topildi! '${cleanWord}' töliq söz sifatida Trie daraxtida mavjud! 🎉 (Murakkablik: O(${cleanWord.length}))`);
+        setStatus(`Topildi! '${cleanWord}' töliq söz sifatida Trie daraxtida mavjud! (Murakkablik: O(${cleanWord.length}))`);
     } else {
         pathNodes.forEach(el => el.classList.remove('active'));
         setStatus(`'${cleanWord}' prefiks sifatida mavjud, lekin töliq söz emas (isEndOfWord = false)!`);

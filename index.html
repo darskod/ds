@@ -15,15 +15,17 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" type="image/png" href="kiut-logo.png">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232346b0'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='800' text-anchor='middle' fill='%238fdc7c'%3EDS%3C/text%3E%3C/svg%3E">
     <!-- Highlight.js Themes (Atom One Dark & Atom One Light) -->
-    <link id="hljsDark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atom-one-dark.min.css">
+    <link id="hljsDark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atom-one-dark.min.css" media="print" onload="this.media=\'all\'">
     <link id="hljsLight" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atom-one-light.min.css" disabled>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..800&family=Caveat:wght@500..700&family=JetBrains+Mono:wght@400;600&display=swap">
-    <link rel="stylesheet" href="style.css?v=202612231446">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..800&family=Caveat:wght@500..700&family=JetBrains+Mono:wght@400;600&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..800&family=Caveat:wght@500..700&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
+    <link rel="stylesheet" href="style.css?v=202612231506">
+    <link rel="stylesheet" href="ikon.css?v=202612231506">
 </head>
 <body>
     <header class="site-header">
@@ -67,7 +69,7 @@
                 <!-- Mavzu haqida ma'lumot paneli -->
                 <div class="topic-info-card" id="topicInfoCard">
                     <div class="topic-info-header">
-                        <h2 id="currentTopicTitle"></h2>
+                        <span id="topicIcon" aria-hidden="true"></span><h2 id="currentTopicTitle"></h2>
                         <div class="topic-header-actions">
                             <button class="theory-toggle-pill" id="theoryPillBtn" title="Nazariya panelini oçiş / yopiş" aria-label="Nazariya panelini oçiş yoki yopiş">
                                 <span class="theory-pill-icon">📖</span>
@@ -158,19 +160,19 @@
                 <h4 class="footer-title" id="footerQuickTitle">Kurs böğlimlari</h4>
                 <ul class="footer-links-list">
                     <li class="ft-group">Çiziqli tuzilmalar</li>
-                    <li><a href="#" onclick="selectCategory('lists'); window.scrollTo({top:0, behavior:'smooth'}); return false;">📋 Röyxatlar</a></li>
-                    <li><a href="#" onclick="selectCategory('stack'); window.scrollTo({top:0, behavior:'smooth'}); return false;">📚 Stek</a></li>
-                    <li><a href="#" onclick="selectCategory('queue'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🔄 Navbat va dek</a></li>
+                    <li><a href="#" onclick="selectCategory('lists'); window.scrollTo({top:0, behavior:'smooth'}); return false;">Röyxatlar</a></li>
+                    <li><a href="#" onclick="selectCategory('stack'); window.scrollTo({top:0, behavior:'smooth'}); return false;">Stek</a></li>
+                    <li><a href="#" onclick="selectCategory('queue'); window.scrollTo({top:0, behavior:'smooth'}); return false;">Navbat va dek</a></li>
                     <li class="ft-group">Algoritmlar</li>
-                    <li><a href="#" onclick="selectCategory('sorting'); window.scrollTo({top:0, behavior:'smooth'}); return false;">⚡ Saralaş</a></li>
-                    <li><a href="#" onclick="selectCategory('recursion'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🔁 Rekursiya</a></li>
-                    <li><a href="#" onclick="selectCategory('searching'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🔍 Qidiruv algoritmlari</a></li>
+                    <li><a href="#" onclick="selectCategory('sorting'); window.scrollTo({top:0, behavior:'smooth'}); return false;">Saralaş</a></li>
+                    <li><a href="#" onclick="selectCategory('recursion'); window.scrollTo({top:0, behavior:'smooth'}); return false;">Rekursiya</a></li>
+                    <li><a href="#" onclick="selectCategory('searching'); window.scrollTo({top:0, behavior:'smooth'}); return false;">Qidiruv algoritmlari</a></li>
                     <li class="ft-group">Daraxtlar</li>
-                    <li><a href="#" onclick="selectCategory('binary_tree'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🌲 Binar daraxtlar</a></li>
-                    <li><a href="#" onclick="selectCategory('non_binary_tree'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🌳 No-binar daraxtlar</a></li>
+                    <li><a href="#" onclick="selectCategory('binary_tree'); window.scrollTo({top:0, behavior:'smooth'}); return false;">Binar daraxtlar</a></li>
+                    <li><a href="#" onclick="selectCategory('non_binary_tree'); window.scrollTo({top:0, behavior:'smooth'}); return false;">No-binar daraxtlar</a></li>
                     <li class="ft-group">Xeşlaş va graflar</li>
-                    <li><a href="#" onclick="selectCategory('hashing'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🔑 Xeşlaş</a></li>
-                    <li><a href="#" onclick="selectCategory('graphs'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🕸️ Graflar (BFS / DFS)</a></li>
+                    <li><a href="#" onclick="selectCategory('hashing'); window.scrollTo({top:0, behavior:'smooth'}); return false;">Xeşlaş</a></li>
+                    <li><a href="#" onclick="selectCategory('graphs'); window.scrollTo({top:0, behavior:'smooth'}); return false;">Graflar (BFS / DFS)</a></li>
                     <li class="ft-group">Materiallar</li>
                     <li><a href="#" onclick="document.getElementById('materialsModalBtn').click(); return false;">📦 Dars materiallari</a></li>
                 </ul>
@@ -243,13 +245,15 @@
         </div>
     </div>
 
-    <script src="topics-data.js?v=202612231446"></script>
-    <script src="theory-data.js?v=202612231446"></script>
-    <script src="materials-data.js?v=202612231446"></script>
-    <script src="script.js?v=202612231446"></script>
-    <script src="extra-codes.js?v=202612231446"></script>
-    <script src="extra-topics.js?v=202612231446"></script>
-    <script src="routes.js?v=202612231446"></script>
-    <script src="search.js?v=202612231446"></script>
+    <script defer src="ikon.js?v=202612231506"></script>
+    <script defer src="topics-data.js?v=202612231506"></script>
+    <script defer src="theory-data.js?v=202612231506"></script>
+    <script defer src="materials-data.js?v=202612231506"></script>
+    <script defer src="script.js?v=202612231506"></script>
+    <script defer src="harakat.js?v=202612231506"></script>
+    <script defer src="extra-codes.js?v=202612231506"></script>
+    <script defer src="extra-topics.js?v=202612231506"></script>
+    <script defer src="routes.js?v=202612231506"></script>
+    <script defer src="search.js?v=202612231506"></script>
 </body>
 </html>

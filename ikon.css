@@ -1,0 +1,13 @@
+/* ==================== 3D ikonka kubigi ==================== */
+.ik { flex: none; display: block; }
+.ik3 {
+  --d: 7px; --ik-face: var(--brand-2, var(--accent)); --ik-ink: #182440;
+  position: relative; flex: none; display: inline-grid; place-items: center; width: 44px; height: 44px; margin: var(--d) var(--d) 0 0;
+  background: var(--ik-face); color: var(--ik-ink); border: 1.5px solid var(--ik-ink); transition: transform .18s ease-out;
+}
+.ik3::before, .ik3::after { content: ""; position: absolute; border: 1.5px solid var(--ik-ink); }
+.ik3::before { left: -1.5px; right: -1.5px; bottom: 100%; height: var(--d); background: color-mix(in srgb, var(--ik-face) 55%, #fff); transform: skewX(-45deg); transform-origin: 0 100%; border-bottom: 0; }
+.ik3::after { left: 100%; top: -1.5px; bottom: -1.5px; width: var(--d); background: color-mix(in srgb, var(--ik-face) 68%, #182440); transform: skewY(-45deg); transform-origin: 0 0; border-left: 0; }
+[data-theme="dark"] .ik3 { --ik-ink: #0f1813; }
+a:hover > .ik3, a:hover .ik3, button:hover .ik3 { transform: translate(-2px, -4px); }
+@media (prefers-reduced-motion: reduce) { .ik3 { transition: none; } }
