@@ -14,9 +14,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..800&family=Caveat:wght@500..700&family=JetBrains+Mono:wght@400;600&display=swap">
-    <link rel="stylesheet" href="style.css?v=202612231246">
-    <link rel="stylesheet" href="theme.css?v=202612231246">
-    <link rel="stylesheet" href="design.css?v=202612231246">
+    <link rel="stylesheet" href="style.css?v=202612231411">
+    <link rel="stylesheet" href="theme.css?v=202612231411">
+    <link rel="stylesheet" href="design.css?v=202612231411">
 </head>
 <body>
     <header class="site-header">
@@ -27,6 +27,10 @@
                 <span class="brand-text" data-i18n="platformTitle">Ma'lumotlar Tuzilmasi va Algoritmlar</span>
             </div>
             <div class="nav-settings">
+                <div class="ds-search" role="search">
+                    <input type="search" id="dsSearch" placeholder="Mavzu yoki fayl qidiriş ( / )" aria-label="Mavzu yoki fayl qidiriş" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="dsSearchResults" aria-autocomplete="list">
+                    <div class="ds-results" id="dsSearchResults" role="listbox" aria-label="Qidiruv natijalari" hidden></div>
+                </div>
                 <a href="materials/documents/Data structures and algorithms Masalalar Töplami.pdf" download class="nav-btn-problems" title="Data Structures & Algorithms Masalalar Töplami (.pdf)" aria-label="Masalalar Töplami"><svg class="mat-svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7.5h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> <span class="mat-text">Masalalar Töplami</span></a>
 
                 <button id="materialsModalBtn" class="nav-btn-materials" title="Barça dars taqdimotlari va kodlar" aria-label="Dars materiallari">
@@ -232,11 +236,12 @@
         </div>
     </div>
 
-    <script src="topics-data.js?v=202612231246"></script>
-    <script src="theory-data.js?v=202612231246"></script>
-    <script src="materials-data.js?v=202612231246"></script>
-    <script src="script.js?v=202612231246"></script>
-    <script src="extra-codes.js?v=202612231246"></script>
-    <script src="extra-topics.js?v=202612231246"></script>
+    <script src="topics-data.js?v=202612231411"></script>
+    <script src="theory-data.js?v=202612231411"></script>
+    <script src="materials-data.js?v=202612231411"></script>
+    <script src="script.js?v=202612231411"></script>
+    <script src="extra-codes.js?v=202612231411"></script>
+    <script src="extra-topics.js?v=202612231411"></script>
+    <script src="search.js?v=202612231411"></script>
 </body>
 </html>
