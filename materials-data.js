@@ -16,7 +16,7 @@ const FEATURED_DOCUMENTS = [
             uz: "Amaliy Masalalarni Yeçiş Yöriqnomasi (Infografika)",
         },
         desc: {
-            uz: "Tartib raqam (N) bo'yicha masalani aniqlash, C++ da ishlash va baholanish bo'yicha ko'rsatma",
+            uz: "Tartib raqam (N) böyiça masalani aniqlaş, C++ da işlaş va baholaniş böyiça körsatma",
         },
         image: "materials/documents/yoriqnoma-talaba.png",
         badge: "Yöriqnoma / Qöllanma"
@@ -36,7 +36,7 @@ const FEATURED_DOCUMENTS = [
     {
         id: "textbook_uz",
         title: {
-            uz: "Data Structures and Algorithms (O'zbekcha darslik)",
+            uz: "Data Structures and Algorithms (Özbekça darslik)",
         },
         desc: {
             uz: "Ma'ruzalar kursi böyiça töliq nazariy va amaliy öquv qöllanma",

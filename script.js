@@ -283,7 +283,7 @@ function renderTheoryPanel() {
             });
         }
         if (mat.zip) {
-            const zLabel = mat.zipLabel || (L.downloadZip || 'Barcha kodlar (.zip)');
+            const zLabel = mat.zipLabel || (L.downloadZip || 'Barça kodlar (.zip)');
             dBtns += `<a href="${mat.zip}" download="${mat.zipName || ''}" class="mat-download-btn zip" title="${zLabel}">📦 ${zLabel}</a>`;
         }
         if (mat.extraZip && mat.extraZip.length) {
@@ -329,7 +329,7 @@ function renderTheoryPanel() {
     if (stepsArr.length > 0) {
         stepsHtml = `
             <div class="theory-section">
-                <div class="theory-section-title">${L.stepsTitle || "Ishlash Qadamlari"}</div>
+                <div class="theory-section-title">${L.stepsTitle || "Işlaş Qadamlari"}</div>
                 <ul class="theory-steps-list">
                     ${stepsArr.map((st, idx) => `
                         <li class="theory-step-item">
@@ -346,7 +346,7 @@ function renderTheoryPanel() {
     if (prosArr.length > 0 || consArr.length > 0) {
         prosConsHtml = `
             <div class="theory-section">
-                <div class="theory-section-title">${L.prosTitle || "Afzalliklari"} &amp; ${L.consTitle || "Kamchiliklari"}</div>
+                <div class="theory-section-title">${L.prosTitle || "Afzalliklari"} &amp; ${L.consTitle || "Kamçiliklari"}</div>
                 <div class="pros-cons-grid">
                     ${prosArr.length > 0 ? `
                         <ul class="pros-list">
@@ -377,7 +377,7 @@ function renderTheoryPanel() {
             });
         }
         if (mat.zip) {
-            const zLabel = mat.zipLabel || (L.downloadZip || 'Barcha kodlar (.zip)');
+            const zLabel = mat.zipLabel || (L.downloadZip || 'Barça kodlar (.zip)');
             dBtns += `<a href="${mat.zip}" download="${mat.zipName || ''}" class="mat-download-btn zip" title="${zLabel}">📦 ${zLabel}</a>`;
         }
         if (mat.extraZip && mat.extraZip.length) {
@@ -407,26 +407,26 @@ function renderTheoryPanel() {
         </div>
 
         <div class="theory-section">
-            <div class="theory-section-title">${L.appTitle || "Qayerda va nima uchun kerak?"}</div>
+            <div class="theory-section-title">${L.appTitle || "Qayerda va nima uçun kerak?"}</div>
             <p class="theory-text">${appStr}</p>
         </div>
 
         <div class="theory-section">
             <div class="theory-section-title">${L.complexityTitle || "Murakkablik Tahlili"}</div>
             <div class="complexity-grid">
-                <div class="complexity-card best" title="${L.bestCase || 'Eng yaxshi holat'}">
-                    <span class="complexity-label">${L.bestCase || "Eng yaxshi"}</span>
+                <div class="complexity-card best" title="${L.bestCase || 'Eng yaxşi holat'}">
+                    <span class="complexity-label">${L.bestCase || "Eng yaxşi"}</span>
                     <span class="complexity-val">${comp.timeBest || "—"}</span>
                 </div>
-                <div class="complexity-card avg" title="${L.avgCase || 'O\'rtacha holat'}">
-                    <span class="complexity-label">${L.avgCase || "O'rtacha"}</span>
+                <div class="complexity-card avg" title="${L.avgCase || 'Örtaça holat'}">
+                    <span class="complexity-label">${L.avgCase || "Örtaça"}</span>
                     <span class="complexity-val">${comp.timeAvg || "—"}</span>
                 </div>
                 <div class="complexity-card worst" title="${L.worstCase || 'Eng yomon holat'}">
                     <span class="complexity-label">${L.worstCase || "Eng yomon"}</span>
                     <span class="complexity-val">${comp.timeWorst || "—"}</span>
                 </div>
-                <div class="complexity-card space" title="${L.spaceComp || 'Qo\'shimcha xotira'}">
+                <div class="complexity-card space" title="${L.spaceComp || 'Qöşimça xotira'}">
                     <span class="complexity-label">${L.spaceComp || "Xotira"}</span>
                     <span class="complexity-val">${comp.space || "—"}</span>
                 </div>
@@ -621,7 +621,7 @@ function renderTopicMaterials() {
     const titleStr = (mat.title && (mat.title[currentLang] || mat.title['uz'])) || mat.lectureNum;
 
     if (mat.status === 'pending') {
-        const msg = (mat.statusMessage && (mat.statusMessage[currentLang] || mat.statusMessage['uz'])) || "Hozircha mavjud emas (Tez kunda taqdim etiladi)";
+        const msg = (mat.statusMessage && (mat.statusMessage[currentLang] || mat.statusMessage['uz'])) || "Hozirça mavjud emas (Tez kunda taqdim etiladi)";
         bar.innerHTML = `
             <div class="lecture-downloads-widget widget-pending">
                 <span class="lecture-mat-badge">📚 ${titleStr}</span>
@@ -652,7 +652,7 @@ function renderTopicMaterials() {
 
     let zipBtns = '';
     if (mat.zip) {
-        const zLabel = mat.zipLabel || (L.downloadZip || 'Barcha kodlar (.zip)');
+        const zLabel = mat.zipLabel || (L.downloadZip || 'Barça kodlar (.zip)');
         zipBtns += `
             <a href="${mat.zip}" download="${mat.zipName || ''}" class="mat-download-btn zip" title="${zLabel}">
                 📦 <span>${zLabel}</span>
@@ -763,7 +763,7 @@ function renderMaterialsModalContent() {
             const descStr = (doc.desc && (doc.desc[currentLang] || doc.desc['uz'])) || '';
             let acts = '';
             if (doc.link) {
-                acts += `<a href="${doc.link}" target="_blank" rel="noopener noreferrer" class="mat-download-btn pdf" style="background:#059669; border-color:#059669; color:#fff;" title="Google Sheets online jadvalni ochish">📈 <span>Online Ochish ↗</span></a>`;
+                acts += `<a href="${doc.link}" target="_blank" rel="noopener noreferrer" class="mat-download-btn pdf" style="background:#059669; border-color:#059669; color:#fff;" title="Google Sheets online jadvalni oçiş">📈 <span>Online Oçiş ↗</span></a>`;
             }
             if (doc.pdf) {
                 acts += `<a href="${doc.pdf}" download class="mat-download-btn pdf" title="PDF formatida yuklab oliş">📥 <span>PDF formatida yuklab oliş</span></a>`;
@@ -772,10 +772,10 @@ function renderMaterialsModalContent() {
                 acts += `<a href="${doc.docx}" download class="mat-download-btn docx" title="Word (.docx) formatida yuklab oliş">📄 <span>Word (.docx)</span></a>`;
             }
             if (doc.xlsx) {
-                acts += `<a href="${doc.xlsx}" download class="mat-download-btn docx" title="Excel (.xlsx) jadvalini yuklash">📊 <span>Excel (.xlsx)</span></a>`;
+                acts += `<a href="${doc.xlsx}" download class="mat-download-btn docx" title="Excel (.xlsx) jadvalini yuklaş">📊 <span>Excel (.xlsx)</span></a>`;
             }
             if (doc.image) {
-                acts += `<a href="${doc.image}" target="_blank" class="mat-download-btn docx" style="border-color:#3b82f6; color:#2563eb;" title="Yoriqnoma infografikasini ochish">🗺️ <span>Rasmni ko'rish ↗</span></a>`;
+                acts += `<a href="${doc.image}" target="_blank" class="mat-download-btn docx" style="border-color:#3b82f6; color:#2563eb;" title="Yoriqnoma infografikasini oçiş">🗺️ <span>Rasmni köriş ↗</span></a>`;
             }
             return `
                 <div class="materials-featured-doc">
@@ -806,7 +806,7 @@ function renderMaterialsModalContent() {
 
         // Agar bu mavzu hali yuklanmagan / mavjud bo'lmasa
         if (item.status === 'pending') {
-            const msg = (item.statusMessage && (item.statusMessage[currentLang] || item.statusMessage['uz'])) || "Hozircha mavjud emas (Tez kunda taqdim etiladi)";
+            const msg = (item.statusMessage && (item.statusMessage[currentLang] || item.statusMessage['uz'])) || "Hozirça mavjud emas (Tez kunda taqdim etiladi)";
             return `
                 <div class="mat-card-item mat-pending">
                     <div class="mat-card-header">
@@ -986,7 +986,7 @@ function renderControls() {
         document.getElementById('btnClear').onclick = () => {
             listData = [];
             renderLinkedList();
-            setStatus('Ro\'yxat tozalandi');
+            setStatus('Röyxat tozalandi');
         };
     }
     else if (sub.type === "stack") {
@@ -1166,7 +1166,7 @@ function renderControls() {
             viewToggleHtml = `
                 <div class="control-group view-switcher">
                     <button class="btn-secondary ${sortViewMode === 'board' ? 'active' : ''}" id="btnViewBoard">
-                        📋 ${L.boardView || "Jadvalli tushuntirish"}
+                        📋 ${L.boardView || "Jadvalli tuşuntiriş"}
                     </button>
                     <button class="btn-secondary ${sortViewMode === 'bar' ? 'active' : ''}" id="btnViewBar">
                         📊 ${L.barView}
@@ -1436,7 +1436,7 @@ function renderControls() {
                 </div>
                 <button class="btn-primary" id="btnOpenHashInsert">${L.insertHash || 'Insert'}</button>
                 <button class="btn-primary" id="btnOpenHashSearch" style="background:#8b5cf6;">${L.search}</button>
-                <button class="btn-secondary" id="btnOpenHashDefault" title="Slayd 22 misolini tiklash">${L.slideExample || 'Slayd misoli'}</button>
+                <button class="btn-secondary" id="btnOpenHashDefault" title="Slayd 22 misolini tiklaş">${L.slideExample || 'Slayd misoli'}</button>
                 <button class="btn-secondary" id="btnOpenHashClear">${L.clear}</button>
             `;
             document.getElementById('btnOpenHashInsert').onclick = async () => {
@@ -1463,7 +1463,7 @@ function renderControls() {
                 </div>
                 <button class="btn-primary" id="btnHashInsert">${L.insertHash || 'Insert'}</button>
                 <button class="btn-primary" id="btnHashSearch" style="background:#8b5cf6;">${L.search}</button>
-                <button class="btn-secondary" id="btnHashDefault" title="Slayd 23 misolini tiklash">${L.slideExample || 'Slayd misoli'}</button>
+                <button class="btn-secondary" id="btnHashDefault" title="Slayd 23 misolini tiklaş">${L.slideExample || 'Slayd misoli'}</button>
                 <button class="btn-secondary" id="btnHashClear">${L.clear}</button>
             `;
             document.getElementById('btnHashInsert').onclick = () => {
@@ -1483,7 +1483,7 @@ function renderControls() {
                 await sleep(400);
                 const idx = hashBuckets[bucket].indexOf(val);
                 if (idx !== -1) {
-                    setStatus(`${val} qiymati ${bucket}-slot zanjirida (${idx + 1}-o'rinda) topildi!`);
+                    setStatus(`${val} qiymati ${bucket}-slot zanjirida (${idx + 1}-örinda) topildi!`);
                     renderHashing(bucket, val);
                 } else {
                     setStatus(`${val} qiymati ${bucket}-slot zanjirida topilmadi!`);
@@ -1577,7 +1577,7 @@ function renderControls() {
     theoryToggleBtn.type = 'button';
     theoryToggleBtn.className = 'btn-secondary theory-ctrl-toggle';
     theoryToggleBtn.innerHTML = `📖 <span>${L.theoryTab || 'Nazariya'}</span>`;
-    theoryToggleBtn.title = L.theorySubtitle || "Nazariya panelini ko'rsatish/yashirish";
+    theoryToggleBtn.title = L.theorySubtitle || "Nazariya panelini körsatiş/yaşiriş";
     theoryToggleBtn.onclick = () => {
         const layout = document.getElementById('workspaceLayout');
         if (!layout) return;
@@ -2214,14 +2214,14 @@ function renderFactorialInitial() {
 
     container.innerHTML = `
         <div class="fact-stack-wrapper">
-            <div class="fact-stack-title">Call Stack (Chaqiruvlar steki)</div>
+            <div class="fact-stack-title">Call Stack (Çaqiruvlar steki)</div>
             <div class="fact-stack-box" id="factStackBox">
                 <div style="color:var(--text-muted); font-size:0.85rem; margin:auto;">(Stek böş)</div>
             </div>
         </div>
         <div class="fact-info-panel">
             <div>
-                <h3 style="font-size:1.1rem; color:var(--primary); margin-bottom:12px;">Faktorial (N!) Rekursiv Hisoblash</h3>
+                <h3 style="font-size:1.1rem; color:var(--primary); margin-bottom:12px;">Faktorial (N!) Rekursiv Hisoblaş</h3>
                 <div class="fact-flow-list" id="factFlowList">
                     <div class="fact-flow-item">Rekursiya formulas: factorial(n) = n * factorial(n - 1)</div>
                     <div class="fact-flow-item">Töxtaş şarti (Base Case): if (n &lt;= 1) return 1;</div>
@@ -2278,7 +2278,7 @@ async function startFactorial(n) {
 
             const flowItem = document.createElement('div');
             flowItem.className = 'fact-flow-item highlight';
-            flowItem.textContent = k === 1 ? '➔ Baza holatiga yetildi: fact(1) = 1 qaytariladi' : `➔ fact(${k}) chaqirildi, ${k} * fact(${k-1}) kutmoqda`;
+            flowItem.textContent = k === 1 ? '➔ Baza holatiga yetildi: fact(1) = 1 qaytariladi' : `➔ fact(${k}) çaqirildi, ${k} * fact(${k-1}) kutmoqda`;
             flowList.appendChild(flowItem);
             flowList.scrollTop = flowList.scrollHeight;
             setStatus(flowItem.textContent);
@@ -2600,7 +2600,7 @@ function toggleRecPause() {
     if (recPaused) {
         pauseBtn.textContent = '▶ ' + L.resume;
         pauseBtn.classList.replace('btn-warning', 'btn-success');
-        setStatus('Rekursiya pauza qilindi. Davom ettirish uchun bosing.');
+        setStatus('Rekursiya pauza qilindi. Davom ettiriş uçun bosing.');
     } else {
         pauseBtn.textContent = '⏸ ' + L.pause;
         pauseBtn.classList.replace('btn-success', 'btn-warning');
@@ -2626,7 +2626,7 @@ function stopRecursion() {
     }
     if (stopBtn) stopBtn.disabled = true;
 
-    setStatus('Rekursiya to\'xtatildi.');
+    setStatus('Rekursiya töxtatildi.');
     if (currentSubId === "factorial") renderFactorialInitial();
     else if (currentSubId === "fibonacci") renderFibonacciInitial();
     else if (currentSubId === "hanoi") initHanoi(3);
@@ -2987,7 +2987,7 @@ async function runGraphDijkstra(start = 0) {
         []
     ];
 
-    setStatus(`Deykstra: Boshlang'ich tugun ${nodeNames[start]} (dist=0). Masofalar yangilanmoqda...`);
+    setStatus(`Deykstra: Boşlanğiç tugun ${nodeNames[start]} (dist=0). Masofalar yangilanmoqda...`);
     const startEl = document.getElementById('graphnode-' + start);
     if (startEl) startEl.classList.add('highlight');
     await sleep(500);
@@ -3010,7 +3010,7 @@ async function runGraphDijkstra(start = 0) {
             uEl.classList.add('sorted');
         }
 
-        setStatus(`Tugun ${nodeNames[u]} tanlandi (masofa: ${dist[u]}). Qo'shnilar bo'shashtirilmoqda (relaxation)...`);
+        setStatus(`Tugun ${nodeNames[u]} tanlandi (masofa: ${dist[u]}). Qöşnilar böşaştirilmoqda (relaxation)...`);
         await sleep(450);
 
         for (let edge of weightAdj[u]) {
@@ -3035,12 +3035,12 @@ async function runGraphDijkstra(start = 0) {
 async function runGraphFloyd() {
     renderGraph();
     const nodeNames = ['A', 'B', 'C', 'D', 'E'];
-    setStatus("Floyd-Varşall: Barcha juftliklar (d[i][j] = min(d[i][j], d[i][k] + d[k][j])) hisoblanmoqda...");
+    setStatus("Floyd-Varşall: Barça juftliklar (d[i][j] = min(d[i][j], d[i][k] + d[k][j])) hisoblanmoqda...");
 
     for (let k = 0; k < 5; k++) {
         const kEl = document.getElementById('graphnode-' + k);
         if (kEl) kEl.classList.add('highlight');
-        setStatus(`Oraliq tugun k = ${nodeNames[k]} orqali tekshirilmoqda...`);
+        setStatus(`Oraliq tugun k = ${nodeNames[k]} orqali tekşirilmoqda...`);
         await sleep(400);
         if (kEl) kEl.classList.remove('highlight');
     }
@@ -3049,7 +3049,7 @@ async function runGraphFloyd() {
         const el = document.getElementById('graphnode-' + i);
         if (el) el.classList.add('sorted');
     }
-    setStatus("Floyd-Varşall yakunlandi: Barcha juftliklar orasidagi minimal masofalar matritsasi hisoblandi (O(V^3))!");
+    setStatus("Floyd-Varşall yakunlandi: Barça juftliklar orasidagi minimal masofalar matritsasi hisoblandi (O(V^3))!");
 }
 
 
@@ -3976,7 +3976,7 @@ function renderQuickTree(state = {}) {
     levelsContainer.className = 'tree-levels-container';
 
     function renderCells(arr, pivotVal = null, isComparing = false) {
-        if (!arr || arr.length === 0) return '<div class="tree-block-cell" style="color:var(--text-muted); font-size:0.8rem;">(bo\'sh)</div>';
+        if (!arr || arr.length === 0) return '<div class="tree-block-cell" style="color:var(--text-muted); font-size:0.8rem;">(böş)</div>';
         return arr.map(num => {
             const isPivot = num === pivotVal;
             const cls = isPivot ? 'tree-block-cell cell-pivot' : (isComparing ? 'tree-block-cell cell-comparing' : 'tree-block-cell');
@@ -4141,7 +4141,7 @@ function renderShellGroups(state = {}) {
     header.innerHTML = `
         <span>⚡ ${L.gapPhase.replace('{h}', gap)}</span>
         <span style="font-size:0.85rem; font-weight:normal; color:var(--text-muted);">
-            (Massiv ${gap} ta mustaqil oraliqli guruhlarga bo'lingan)
+            (Massiv ${gap} ta mustaqil oraliqli guruhlarga bölingan)
         </span>
     `;
     container.appendChild(header);
@@ -4325,7 +4325,7 @@ function renderTrie() {
         if (node.isEndOfWord) {
             const badge = document.createElement('span');
             badge.className = 'trie-end-badge';
-            badge.textContent = 'so\'z';
+            badge.textContent = 'söz';
             nodeWrapper.appendChild(badge);
         }
 
@@ -4469,8 +4469,8 @@ function renderCountingBoardState(state = {}) {
     secCount.className = 'cs-array-section';
     secCount.innerHTML = `
         <div class="cs-section-header">
-            <span class="cs-section-title">2. Sanash / Chastota massivi C (Count Array)</span>
-            <span class="cs-section-formula">0 dan ${maxVal} gacha bo'lgan qiymatlar</span>
+            <span class="cs-section-title">2. Sanaş / Çastota massivi C (Count Array)</span>
+            <span class="cs-section-formula">0 dan ${maxVal} gaça bölgan qiymatlar</span>
         </div>
         <div class="cs-cells-row">
             ${countingCountData.map((cnt, val) => `
@@ -4523,15 +4523,15 @@ async function sortCountingBoard(signal) {
         countingCountData[val]++;
         renderCountingBoardState({
             phase: 1,
-            text: `A[${i}] = ${val} uchradi -> Count[${val}] = ${countingCountData[val]}`,
+            text: `A[${i}] = ${val} uçradi -> Count[${val}] = ${countingCountData[val]}`,
             activeIn: i,
             activeCount: val
         });
-        setStatus(`A[${i}] = ${val} uchradi -> Count[${val}] = ${countingCountData[val]}`);
+        setStatus(`A[${i}] = ${val} uçradi -> Count[${val}] = ${countingCountData[val]}`);
         await sleep(delay, signal);
     }
 
-    renderCountingBoardState({ phase: 1, text: "Barcha elementlar sanab chiqildi" });
+    renderCountingBoardState({ phase: 1, text: "Barça elementlar sanab çiqildi" });
     await sleep(delay, signal);
 
     // Phase 2: Cumulative Prefixes
@@ -4547,7 +4547,7 @@ async function sortCountingBoard(signal) {
         await sleep(delay, signal);
     }
 
-    renderCountingBoardState({ phase: 2, text: "Kumulyativ chegaralar tayyor" });
+    renderCountingBoardState({ phase: 2, text: "Kumulyativ çegaralar tayyor" });
     await sleep(delay, signal);
 
     // Phase 3: Place elements into Output
@@ -4570,6 +4570,6 @@ async function sortCountingBoard(signal) {
     }
 
     // Phase 4: Final Completed
-    renderCountingBoardState({ phase: 4, text: "Barcha elementlar tartiblandi!" });
+    renderCountingBoardState({ phase: 4, text: "Barça elementlar tartiblandi!" });
     setStatus(UI_DICT[currentLang].sortedAll);
 }

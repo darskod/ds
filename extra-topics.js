@@ -323,7 +323,7 @@
         "O(n · n!)", "O(n)", ["newSize = 1 bölsa qaytamiz.", "newSize - 1 harf uçun rekursiv çaqiruv.", "Ikki harf qolganda sözni çiqaramiz.", "Oxirgi newSize harfni siljitamiz."]);
     DSA_THEORY.general_tree = theory(T("No-binar daraxtlar", "General trees", "Деревья общего вида"),
         "Umumiy daraxtda tugun bolalari soni çeklanmagan. Eng qulay tasvir: har tugunda eng çap bola va öng aka-uka körsatkiçi (ikki boğlamli variantda eng öng bola va çap aka-uka ham).",
-        "Fayl tizimi, tashkilot tuzilmasi, HTML/XML hujjat daraxti.",
+        "Fayl tizimi, taşkilot tuzilmasi, HTML/XML hujjat daraxti.",
         "O(n)", "O(n)", ["Preorder: tugun, keyin bolalari çapdan öngga.", "Postorder: bolalari, keyin tugun.", "Level order: navbat yordamida daraja-daraja."]);
 
     // ---------- Pleyer ----------

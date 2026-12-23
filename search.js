@@ -1,5 +1,5 @@
 /**
- * Qidiruv: 36 ta mavzu (nomi, tavsifi, nazariyasi, kodi) va ma'ruza fayllari içidan.
+ * Qidiruv: hamma mavzular (nomi, tavsifi, nazariyasi, kodi) va ma'ruza fayllari içidan.
  * Yangi va eski imlo farq qilmaydi: «röyxat», «royxat», «ro'yxat» bir xil topiladi.
  */
 (function () {
